@@ -1,5 +1,5 @@
 {
-  "_at": "2026-12-01T07:51:43.772Z",
+  "_at": "2026-12-01T08:39:51.123Z",
   "_session": "Market closed",
   "_source": "Yahoo Finance + FRED",
   "condition": "Stressed",
@@ -16,7 +16,7 @@
     "putCallSig": "Hedging",
     "dist52wSig": "Pulling back"
   },
-  "comment": "SPY ($733) is below key moving averages with deteriorating internals — the technical structure is broken and defensive positioning is warranted. VIX at 22.0 is above normal — the options market is pricing in more risk than the price action currently suggests.",
+  "comment": "SPY ($733) is below key moving averages with deteriorating internals — the technical structure is broken and defensive positioning is warranted. VIX at 21.3 is above normal — the options market is pricing in more risk than the price action currently suggests.",
   "chart": {
     "labels": [
       "7/24",
@@ -398,11 +398,11 @@
     "ma50": "$756.63",
     "ma200": "$733.60",
     "macd": "-10.72",
-    "vix": "22.0",
+    "vix": "21.3",
     "us10y": "4.92%",
     "us2y": "4.69%",
     "ycSpread": "+0.23%",
-    "oil": "$83.82",
+    "oil": "$84.00",
     "hy": "368 bps",
     "ig": "97 bps",
     "fedRate": "3.75-4.00%",
@@ -416,10 +416,10 @@
     "ma50": 756.6277954101563,
     "ma200": 733.600749206543,
     "macd": -10.71570342840539,
-    "vix": 21.959999084472656,
+    "vix": 21.34000015258789,
     "us10y": 4.922999858856201,
     "us2y": 4.69,
-    "oil": 83.81999969482422,
+    "oil": 84,
     "hy": 368,
     "ig": 97,
     "ycSpread": 0.23299985885620078,
