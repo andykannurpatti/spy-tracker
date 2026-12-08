@@ -1,12 +1,12 @@
 {
-  "_at": "2026-12-08T06:45:28.320Z",
-  "_session": "Market closed",
+  "_at": "2026-12-08T23:46:01.848Z",
+  "_session": "Post-market",
   "_source": "Yahoo Finance + FRED",
   "condition": "Stressed",
   "signals": {
     "ma50s": "Below",
     "ma200s": "Below",
-    "rsiSig": "Near oversold",
+    "rsiSig": "Neutral",
     "vixSig": "Elevated",
     "spreadSig": "Normal",
     "ycSig": "Steepening",
@@ -16,10 +16,9 @@
     "putCallSig": "Hedging",
     "dist52wSig": "Pulling back"
   },
-  "comment": "SPY ($721) is below key moving averages with deteriorating internals — the technical structure is broken and defensive positioning is warranted. VIX at 23.3 is above normal — the options market is pricing in more risk than the price action currently suggests.",
+  "comment": "SPY ($724) is below key moving averages with deteriorating internals — the technical structure is broken and defensive positioning is warranted. VIX at 21.8 is above normal — the options market is pricing in more risk than the price action currently suggests.",
   "chart": {
     "labels": [
-      "7/31",
       "8/3",
       "8/4",
       "8/5",
@@ -108,10 +107,10 @@
       "12/2",
       "12/3",
       "12/4",
-      "12/7"
+      "12/7",
+      "12/8"
     ],
     "closes": [
-      747.03,
       757.67,
       771.33,
       769.79,
@@ -200,10 +199,10 @@
       738.86,
       739.18,
       728.08,
-      721.14
+      721.14,
+      724.36
     ],
     "ma50": [
-      744.99,
       745.32,
       745.89,
       746.37,
@@ -292,10 +291,10 @@
       755.25,
       754.68,
       753.89,
-      752.89
+      752.89,
+      752.06
     ],
     "ma200": [
-      700.39,
       700.86,
       701.39,
       701.94,
@@ -384,48 +383,49 @@
       734.17,
       734.43,
       734.65,
-      734.81
+      734.81,
+      735.02
     ]
   },
   "display": {
-    "price": "$721.14",
-    "changePct": "-0.95%",
+    "price": "$724.36",
+    "changePct": "+0.45%",
     "ath": "$779.09",
-    "drawdown": "-7.4%",
+    "drawdown": "-7.0%",
     "high52w": "$779.09",
-    "dist52w": "-7.4%",
-    "rsi": "42.0",
-    "ma50": "$752.89",
-    "ma200": "$734.81",
-    "macd": "-6.87",
-    "vix": "23.3",
+    "dist52w": "-7.0%",
+    "rsi": "43.7",
+    "ma50": "$752.06",
+    "ma200": "$735.02",
+    "macd": "-6.85",
+    "vix": "21.8",
     "us10y": "5.00%",
     "us2y": "4.79%",
     "ycSpread": "+0.21%",
-    "oil": "$81.27",
-    "hy": "355 bps",
-    "ig": "94 bps",
+    "oil": "$82.15",
+    "hy": "363 bps",
+    "ig": "96 bps",
     "fedRate": "3.75-4.00%",
     "breadthPct": "63.6%",
     "putCall": "1.05"
   },
   "_raw": {
-    "price": 721.1400146484375,
-    "changePct": -0.9531922698751758,
-    "rsi": 41.959887208736156,
-    "ma50": 752.8895959472657,
-    "ma200": 734.8082995605469,
-    "macd": -6.871331062221543,
-    "vix": 23.260000228881836,
+    "price": 724.3599853515625,
+    "changePct": 0.4465111681113363,
+    "rsi": 43.711574217061745,
+    "ma50": 752.0645959472656,
+    "ma200": 735.0181494140625,
+    "macd": -6.846033129374632,
+    "vix": 21.829999923706055,
     "us10y": 5.004000186920166,
     "us2y": 4.79,
-    "oil": 81.2699966430664,
-    "hy": 355,
-    "ig": 94,
+    "oil": 82.1500015258789,
+    "hy": 363,
+    "ig": 96,
     "ycSpread": 0.21400018692016598,
-    "drawdown": -7.438166349135121,
+    "drawdown": -7.024867424475372,
     "breadthPct": 63.63636363636363,
     "putCall": 1.05,
-    "dist52w": -7.438166349135121
+    "dist52w": -7.024867424475372
   }
 }
