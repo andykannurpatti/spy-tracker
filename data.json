@@ -1,6 +1,6 @@
 {
-  "_at": "2026-12-09T00:52:47.688Z",
-  "_session": "Post-market",
+  "_at": "2026-12-09T01:24:12.628Z",
+  "_session": "Market closed",
   "_source": "Yahoo Finance + FRED",
   "condition": "Stressed",
   "signals": {
@@ -12,7 +12,7 @@
     "ycSig": "Steepening",
     "macdSig": "Bearish",
     "oilSig": "Stable",
-    "breadthSig": "Healthy",
+    "breadthSig": "Narrowing",
     "putCallSig": "Hedging",
     "dist52wSig": "Pulling back"
   },
@@ -402,11 +402,11 @@
     "us10y": "5.00%",
     "us2y": "4.79%",
     "ycSpread": "+0.21%",
-    "oil": "$82.11",
+    "oil": "$82.09",
     "hy": "363 bps",
     "ig": "96 bps",
     "fedRate": "3.75-4.00%",
-    "breadthPct": "63.6%",
+    "breadthPct": "54.5%",
     "putCall": "1.05"
   },
   "_raw": {
@@ -419,12 +419,12 @@
     "vix": 21.829999923706055,
     "us10y": 5.004000186920166,
     "us2y": 4.79,
-    "oil": 82.11000061035156,
+    "oil": 82.08999633789062,
     "hy": 363,
     "ig": 96,
     "ycSpread": 0.21400018692016598,
     "drawdown": -7.024867424475372,
-    "breadthPct": 63.63636363636363,
+    "breadthPct": 54.54545454545454,
     "putCall": 1.05,
     "dist52w": -7.024867424475372
   }
