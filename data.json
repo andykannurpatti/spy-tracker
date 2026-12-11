@@ -1,5 +1,5 @@
 {
-  "_at": "2026-12-11T09:47:47.122Z",
+  "_at": "2026-12-11T10:17:45.600Z",
   "_session": "Pre-market",
   "_source": "Yahoo Finance + FRED",
   "condition": "Stressed",
@@ -12,11 +12,11 @@
     "ycSig": "Flat",
     "macdSig": "Bearish",
     "oilSig": "Stable",
-    "breadthSig": "Thin",
+    "breadthSig": "Narrowing",
     "putCallSig": "Hedging",
     "dist52wSig": "Pulling back"
   },
-  "comment": "SPY ($704) is below key moving averages with deteriorating internals — the technical structure is broken and defensive positioning is warranted. Only 36% of S&P 500 stocks are above their 200-day MA — thin breadth historically precedes more significant corrections.",
+  "comment": "SPY ($704) is below key moving averages with deteriorating internals — the technical structure is broken and defensive positioning is warranted. VIX at 26.8 is above normal — the options market is pricing in more risk than the price action currently suggests.",
   "chart": {
     "labels": [
       "8/5",
@@ -398,15 +398,15 @@
     "ma50": "$750.09",
     "ma200": "$735.26",
     "macd": "-8.23",
-    "vix": "27.3",
+    "vix": "26.8",
     "us10y": "4.93%",
     "us2y": "4.78%",
     "ycSpread": "+0.15%",
-    "oil": "$77.89",
+    "oil": "$78.12",
     "hy": "365 bps",
     "ig": "95 bps",
     "fedRate": "3.75-4.00%",
-    "breadthPct": "36.4%",
+    "breadthPct": "40.0%",
     "putCall": "1.05"
   },
   "_raw": {
@@ -416,15 +416,15 @@
     "ma50": 750.0929956054688,
     "ma200": 735.2568994140624,
     "macd": -8.234662544150751,
-    "vix": 27.309999465942383,
+    "vix": 26.809999465942383,
     "us10y": 4.928999900817871,
     "us2y": 4.78,
-    "oil": 77.88999938964844,
+    "oil": 78.12000274658203,
     "hy": 365,
     "ig": 95,
     "ycSpread": 0.14899990081787085,
     "drawdown": -9.702348156163945,
-    "breadthPct": 36.36363636363637,
+    "breadthPct": 40,
     "putCall": 1.05,
     "dist52w": -9.702348156163945
   }
