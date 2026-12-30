@@ -32,8 +32,11 @@ function get(url) {
 async function yahooChart(symbol, range = '1y') {
   const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?interval=1d&range=${range}`;
   const data = await get(url);
-  const result = data.chart.result[0];
+  const result = data && data.chart && data.chart.result && data.chart.result[0];
   if (!result) throw new Error(`Symbol not found on Yahoo Finance: ${symbol}`);
+  if (!result.timestamp || !result.indicators || !result.indicators.quote || !result.indicators.quote[0]) {
+    throw new Error(`No price data returned for ${symbol}`);
+  }
   const pairs = result.timestamp
     .map((ts, i) => ({ ts, close: result.indicators.quote[0].close[i] }))
     .filter(p => p.close !== null && p.close !== undefined && !isNaN(p.close));
@@ -265,8 +268,23 @@ async function main() {
 
   // 4. Oil (WTI)
   console.log('Fetching WTI oil...');
-  const oilData = await yahooChart('CL=F', '5d');
-  const oil = oilData.closes[oilData.closes.length - 1];
+  // Yahoo sometimes returns no data for CL=F (contract roll). Try a wider range,
+  // then Brent, then fall back to the last good value in data.json.
+  let oil = null;
+  for (const [sym, rng] of [['CL=F','5d'],['CL=F','1mo'],['BZ=F','1mo']]) {
+    try {
+      const d = await yahooChart(sym, rng);
+      oil = d.closes[d.closes.length - 1];
+      if (oil > 0) { if (sym !== 'CL=F') console.log('  (using ' + sym + ' as WTI fallback)'); break; }
+    } catch (e) { console.log('  Oil ' + sym + ' ' + rng + ' failed: ' + e.message); oil = null; }
+  }
+  if (!(oil > 0)) {
+    try {
+      const prev = JSON.parse(fs.readFileSync('data.json', 'utf8'));
+      oil = parseFloat(String(prev._raw.oil));
+      console.log('  Using previous oil value from data.json: ' + oil);
+    } catch (e) { oil = 75; console.log('  Oil unavailable, using neutral default'); }
+  }
   console.log(`  Oil: $${oil.toFixed(2)}`);
 
   // 5. Breadth — % of S&P 500 sector ETFs above their own 200-day MA
