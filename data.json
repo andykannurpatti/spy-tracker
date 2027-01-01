@@ -1,6 +1,6 @@
 {
-  "_at": "2027-01-01T20:57:37.905Z",
-  "_session": "Market open",
+  "_at": "2027-01-01T21:24:43.427Z",
+  "_session": "Post-market",
   "_source": "Yahoo Finance + FRED",
   "condition": "Stressed",
   "signals": {
